@@ -39,3 +39,10 @@ Prioritized action list with owners and suggested timeline.
 Discussion guide, screener, raw data references (if applicable).
 
 Use plain language. Avoid jargon. Lead with recommendations — stakeholders read the front, designers need the evidence in the middle.
+
+## Live Data Sources
+
+- **WCAG 2.2 guidelines** via W3C API — authoritative accessibility success criteria
+- **axe-core accessibility rule database** — automated rule descriptions and impact levels
+- **Nielsen Norman Group heuristics** (public) — the 10 usability heuristics for severity rating
+- **Chrome UX Report (CrUX)** via Google APIs — real-world field data on Core Web Vitals and UX metrics

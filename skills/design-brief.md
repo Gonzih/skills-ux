@@ -49,3 +49,9 @@ Key dates and review checkpoints.
 Unresolved decisions that need answers before or during design.
 
 Keep it concise — a brief that's too long won't be read. Aim for 1–2 pages.
+
+## Live Data Sources
+
+- **Material Design components API** — Google's component specs, usage guidelines, and design tokens
+- **Apple HIG guidelines** (public) — Human Interface Guidelines for iOS, macOS, and cross-platform patterns
+- **Figma community templates** (public API) — community-sourced wireframe kits and UI component libraries

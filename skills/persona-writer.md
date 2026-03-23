@@ -46,3 +46,9 @@ How this persona would describe a great experience in their own words.
 ---
 
 Ground every claim in the data provided. Flag any attribute that is inferred rather than directly observed. Avoid stereotypes. If the data supports segmentation into multiple distinct personas, explain the rationale for the split.
+
+## Live Data Sources
+
+- **Storybook community addons registry** — catalog of UI component addons and adoption trends
+- **npm downloads for UI libraries** (npmjs.com/api) — download counts and popularity signals for design system packages
+- **bundlephobia.com size data** — bundle size and tree-shaking stats for UI library evaluation
