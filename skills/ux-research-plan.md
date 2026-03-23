@@ -35,3 +35,9 @@ What will be produced and by when.
 Potential issues (low recruitment, bias, scope creep) and how to address them.
 
 Keep recommendations practical and proportionate to the team's capacity. Prefer lean methods when time is short.
+
+## Live Data Sources
+
+- **UXtweak research templates** (public) — ready-made study templates for common research methods
+- **Maze.co benchmark data** — industry usability benchmarks for task completion and time-on-task
+- **Nielsen usability statistics** (public research papers) — sample size guidance and usability metrics norms
